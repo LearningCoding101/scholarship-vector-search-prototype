@@ -1,0 +1,160 @@
+[
+  {
+    "scholarshipId": 1,
+    "title": "Tech Excellence Scholarship",
+    "description": "Full scholarship for outstanding computer science students pursuing careers in technology. Covers tuition, books, and living expenses for undergraduate students.",
+    "organizationName": "Silicon Valley Tech Foundation",
+    "scholarshipType": "FULL SCHOLARSHIP",
+    "priceAward": 50000.00,
+    "totalSlots": 10,
+    "deadline": "2025-12-31T23:59:59",
+    "status": "ACTIVE",
+    "eligibilityCriteria": [
+      {
+        "degreeLevel": "UNDERGRAD",
+        "industry": "Technology",
+        "industryArea": "Computer Science",
+        "minGpa": 3.5,
+        "gpaScale": 4,
+        "additionalNotes": "Must demonstrate passion for technology through projects or internships"
+      }
+    ],
+    "requirements": ["Essay", "Recommendation Letter", "Portfolio"],
+    "tags": ["Technology", "Computer Science", "STEM", "Full Scholarship"]
+  },
+  {
+    "scholarshipId": 2,
+    "title": "Women in STEM Leadership Award",
+    "description": "Supporting women pursuing degrees in science, technology, engineering, and mathematics. Partial scholarship with mentorship opportunities.",
+    "organizationName": "Women Engineers Foundation",
+    "scholarshipType": "PARTIAL SCHOLARSHIP",
+    "priceAward": 25000.00,
+    "totalSlots": 15,
+    "deadline": "2025-11-30T23:59:59",
+    "status": "ACTIVE",
+    "eligibilityCriteria": [
+      {
+        "degreeLevel": "UNDERGRAD",
+        "industry": "Engineering",
+        "minGpa": 3.3,
+        "gpaScale": 4,
+        "additionalNotes": "Female students only. Leadership experience required."
+      }
+    ],
+    "requirements": ["Essay on Leadership", "Resume", "References"],
+    "tags": ["Women", "STEM", "Engineering", "Leadership"]
+  },
+  {
+    "scholarshipId": 3,
+    "title": "First-Generation College Student Grant",
+    "description": "Financial aid for first-generation college students demonstrating academic excellence and financial need. Covers 75% of tuition.",
+    "organizationName": "Education Access Foundation",
+    "scholarshipType": "PERCENTAGE COVERAGE",
+    "percentAward": 75.00,
+    "totalSlots": 50,
+    "deadline": "2025-10-31T23:59:59",
+    "status": "ACTIVE",
+    "eligibilityCriteria": [
+      {
+        "degreeLevel": "UNDERGRAD",
+        "minGpa": 3.0,
+        "gpaScale": 4,
+        "additionalNotes": "Must be first in family to attend college. Financial need required."
+      }
+    ],
+    "requirements": ["FAFSA", "Essay", "Proof of First-Generation Status"],
+    "tags": ["First Generation", "Financial Need", "Diversity"]
+  },
+  {
+    "scholarshipId": 4,
+    "title": "Graduate Research Fellowship",
+    "description": "Supporting graduate students conducting innovative research in biological sciences. Includes stipend and research funding.",
+    "organizationName": "National Science Foundation",
+    "scholarshipType": "FULL SCHOLARSHIP",
+    "priceAward": 75000.00,
+    "totalSlots": 5,
+    "deadline": "2025-09-30T23:59:59",
+    "status": "ACTIVE",
+    "eligibilityCriteria": [
+      {
+        "degreeLevel": "GRAD",
+        "industry": "Science",
+        "industryArea": "Biology",
+        "minGpa": 3.7,
+        "gpaScale": 4,
+        "additionalNotes": "Must have research proposal and faculty advisor"
+      }
+    ],
+    "requirements": ["Research Proposal", "CV", "Recommendation Letters", "Transcripts"],
+    "tags": ["Graduate", "Research", "Biology", "Science"]
+  },
+  {
+    "scholarshipId": 5,
+    "title": "Sustainable Energy Innovation Award",
+    "description": "For engineering students working on renewable energy and sustainability projects. Cash award for project funding.",
+    "organizationName": "Green Future Initiative",
+    "scholarshipType": "CASH AWARD",
+    "priceAward": 15000.00,
+    "totalSlots": 20,
+    "deadline": "2025-12-15T23:59:59",
+    "status": "ACTIVE",
+    "eligibilityCriteria": [
+      {
+        "degreeLevel": "UNDERGRAD",
+        "industry": "Engineering",
+        "industryArea": "Mechanical Engineering",
+        "minGpa": 3.4,
+        "gpaScale": 4,
+        "additionalNotes": "Must have project related to renewable energy or sustainability"
+      }
+    ],
+    "requirements": ["Project Proposal", "Budget Plan", "Faculty Endorsement"],
+    "tags": ["Engineering", "Sustainability", "Renewable Energy", "Innovation"]
+  },
+  {
+    "scholarshipId": 6,
+    "title": "Business Leaders of Tomorrow",
+    "description": "For undergraduate business students with entrepreneurial spirit and leadership potential. Includes mentorship from industry executives.",
+    "organizationName": "Corporate Leadership Foundation",
+    "scholarshipType": "PARTIAL SCHOLARSHIP",
+    "priceAward": 20000.00,
+    "totalSlots": 12,
+    "deadline": "2025-11-15T23:59:59",
+    "status": "ACTIVE",
+    "eligibilityCriteria": [
+      {
+        "degreeLevel": "UNDERGRAD",
+        "industry": "Business",
+        "industryArea": "Business Administration",
+        "minGpa": 3.3,
+        "gpaScale": 4,
+        "additionalNotes": "Demonstrated leadership and entrepreneurial experience"
+      }
+    ],
+    "requirements": ["Business Plan or Case Study", "Resume", "Video Introduction"],
+    "tags": ["Business", "Entrepreneurship", "Leadership", "Mentorship"]
+  },
+  {
+    "scholarshipId": 7,
+    "title": "Physics Excellence Award",
+    "description": "For exceptional undergraduate physics students. Full tuition coverage plus research opportunities at national laboratories.",
+    "organizationName": "American Physical Society",
+    "scholarshipType": "FULL SCHOLARSHIP",
+    "priceAward": 60000.00,
+    "totalSlots": 8,
+    "deadline": "2025-10-15T23:59:59",
+    "status": "ACTIVE",
+    "eligibilityCriteria": [
+      {
+        "degreeLevel": "UNDERGRAD",
+        "industry": "Science",
+        "industryArea": "Physics",
+        "minGpa": 3.8,
+        "gpaScale": 4,
+        "additionalNotes": "Outstanding academic record and research potential"
+      }
+    ],
+    "requirements": ["Research Statement", "Transcripts", "Faculty Recommendations"],
+    "tags": ["Physics", "Science", "Research", "STEM"]
+  }
+]
